@@ -515,7 +515,7 @@ var CONFIG = {
     { name:"Instagram", handle:"@ndrx_k", url:"https://www.instagram.com/ndrx_k", icon:"instagram" },
     { name:"YouTube",   handle:"Juy_preset", url:"https://www.youtube.com/@Juy_preset", icon:"youtube" },
     { name:"Telegram",  handle:"@juy_market", url:"https://t.me/juy_market", icon:"telegram" },
-    { name:"Email",     handle:"email@contoh.com — tambahkan email",   url:"#", icon:"email" }
+    { name:"Email",     handle:"hendikusnandar21@gmail.com",   url:"mailto:hendikusnandar21@gmail.com", icon:"email" }
   ]
 };
 
@@ -584,7 +584,7 @@ document.getElementById("skillsList").innerHTML = CONFIG.skills.map(function(s,i
 
 /* ---- Socials ---- */
 document.getElementById("socials").innerHTML = CONFIG.socials.map(function(s){
-  var ext = s.url && s.url !== "#";
+  var ext = s.url && s.url !== "#" && s.url.indexOf("mailto:") !== 0;
   return '<a class="social" href="'+esc(s.url)+'"'+(ext?' target="_blank" rel="noopener"':"")
     + ' aria-label="'+esc(s.name)+" Juy Veyra"+'">'
     + '<span class="icon">'+(ICONS[s.icon]||"")+'</span>'
